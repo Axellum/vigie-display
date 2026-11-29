@@ -1,5 +1,7 @@
 # Architecture
 
+*[Lire cette page en français](architecture.fr.md)*
+
 ## Data flow
 
 ```text

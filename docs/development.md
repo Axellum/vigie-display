@@ -1,5 +1,7 @@
 # Development
 
+*[Lire cette page en français](development.fr.md)*
+
 ## Tests on a PC
 
 ```bash
