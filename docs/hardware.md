@@ -1,5 +1,7 @@
 # Hardware
 
+*[Lire cette page en français](hardware.fr.md)*
+
 Vigie display runs on two ESP32-P4 touch screens. Both use an ESP32-C6 co-processor for Wi-Fi
 (over SDIO) and a MIPI-DSI panel. Pick one with `vigie_board`:
 

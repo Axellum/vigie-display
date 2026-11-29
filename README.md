@@ -2,6 +2,8 @@
 
 # Vigie display
 
+*[Lire ce document en français](README.fr.md)*
+
 World hazards and local weather on an ESP32-P4 touch screen, without Home Assistant.
 
 **[Project page](https://axellum.github.io/vigie-display/)** ·

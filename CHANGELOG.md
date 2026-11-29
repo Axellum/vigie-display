@@ -7,6 +7,8 @@ All notable changes to this project are documented here. Format:
 
 ### Added
 
+- Docs in French: the README and the six pages of `docs/` (installation, hardware, development,
+  architecture, API frame, roadmap), each beside its English page (`*.fr.md`), linked both ways.
 - The sea page, a second page of the screen (ADR 0004), for the surf spot of the new `vigie_spot`
   substitution (empty by default: no sea page). For surf, kite, boat and shore fishing: a verdict, why
   it is not good, the best slot, one bar per hour of the next 24 (night dark, a white line for now) and

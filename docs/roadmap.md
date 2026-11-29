@@ -1,5 +1,7 @@
 # Roadmap
 
+*[Lire cette page en français](roadmap.fr.md)*
+
 ## Done (0.1.0, not released yet)
 
 - Firmware compiles for the Waveshare 7B with ESPHome 2026.9.1; run on the board on 2026-10-20.

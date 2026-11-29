@@ -1,5 +1,7 @@
 # Installation
 
+*[Lire cette page en français](installation.fr.md)*
+
 From a bare board to a Vigie screen: about 30 minutes, most of it the first build. Nothing to
 solder; a computer, a USB-C cable that carries data, and a Wi-Fi network.
 

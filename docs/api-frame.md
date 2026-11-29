@@ -1,5 +1,7 @@
 # The API frame (display side)
 
+*[Lire cette page en français](api-frame.fr.md)*
+
 The contract is owned by **vigie-api**: `docs/embedded-frame.md` in that repository is the single
 source (every line type, every column, units). This page only says how the display uses it.
 
