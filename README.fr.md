@@ -4,6 +4,10 @@
 
 *[Read this document in English](README.md)*
 
+> **Mis de côté depuis novembre 2026.** L'écran de Vigie est maintenant [Meridien](https://github.com/Axellum/meridien),
+> un firmware ESP-IDF natif (début de projet) pour la Waveshare 7B et le M5Stack Tab5, qui lit l'API Vigie. Ce
+> code reste ici tel quel ; il n'est plus développé.
+
 Les dangers du monde et la météo locale sur un écran tactile ESP32-P4, sans Home Assistant.
 
 **[Page du projet](https://axellum.github.io/vigie-display/)** ·
